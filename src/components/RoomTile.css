@@ -1,0 +1,66 @@
+.room-tile {
+  position: relative;
+  width: 120px;
+  height: 100px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-tile);
+  background: var(--tile-bg);
+  text-align: left;
+  font-weight: 300;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  transition:
+    background-color 150ms ease,
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.room-tile:hover {
+  background: var(--tile-bg-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+.room-tile:active {
+  transform: translateY(0);
+}
+
+.room-tile__label {
+  position: absolute;
+  top: 8px;
+  left: 7px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.room-tile__nr {
+  position: absolute;
+  top: 30px;
+  left: 7px;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.room-tile__number {
+  position: absolute;
+  top: 30px;
+  left: 38px;
+  font-size: 52px;
+  line-height: 1;
+}
+
+.room-tile__badge {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 11px;
+  background: var(--badge);
+  color: #2a1a00;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+}

@@ -1,0 +1,18 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(242, 247, 247, 0.82);
+}
+
+.logo__icon {
+  width: 32px;
+  height: 40px;
+}
+
+.logo__text {
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1;
+}

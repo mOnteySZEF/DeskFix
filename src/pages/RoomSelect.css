@@ -1,0 +1,32 @@
+.room-select {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.room-select__title {
+  margin: 0 0 40px;
+  font-size: 28px;
+  font-weight: 300;
+}
+
+.room-select__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 120px);
+  justify-content: center;
+  gap: 29px 22px;
+  width: 100%;
+  /* 6 kafelków po 120px + 5 odstępów po 22px */
+  max-width: 830px;
+}
+
+@media (max-width: 720px) {
+  .room-select {
+    padding-top: 32px;
+  }
+
+  .room-select__grid {
+    gap: 16px;
+  }
+}
